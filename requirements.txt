@@ -1,0 +1,6 @@
+crawl4ai
+pydantic
+google-genai
+python-dotenv
+pandas
+httpx
